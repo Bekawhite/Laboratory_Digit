@@ -2967,4 +2967,5 @@ def show_security_metrics(user):
 
 # Initialize the enhanced application
 if __name__ == "__main__":
+
     main()
